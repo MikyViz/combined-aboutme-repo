@@ -246,6 +246,18 @@ const allProjects = ref([
     icon: "mdi-email-check-outline",
     roles: ["Extension Dev"],
   },
+  {
+    nameKey: "projects.four-cubits.name",
+    descKey: "projects.four-cubits.description",
+    git: "https://github.com/MikyViz/FourCubits",
+    folder: "four-cubits",
+    site: [
+      "https://four-cubits.vercel.app/"
+    ],
+    imgs: [],
+    icon: "mdi-controller-classic",
+    roles: ["Frontend"],
+  }
 ]);
 
 // Role color mapping

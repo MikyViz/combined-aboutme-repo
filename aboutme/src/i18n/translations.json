@@ -159,6 +159,10 @@
       "todoMailer": {
         "name": "Todo Mailer",
         "description": "Todo Mailer is a simple reminder note extension that sends your tasks by email so they don't get lost in browser tabs and pop-ups."
+      },
+      "four-cubits": {
+        "name": "Four Cubits",
+        "description": "An online game where you develop a small outpost and turn it into a settlement. Built with Vue.js."
       }
     },
     "backendProjects": {
@@ -325,6 +329,10 @@
       "todoMailer": {
         "name": "Todo Mailer",
         "description": "Todo Mailer — это простое расширение для создания напоминаний, которое отправляет ваши задачи по электронной почте, чтобы они не терялись во вкладках браузера и всплывающих окнах."
+      },
+      "four-cubits": {
+        "name": "Four Cubits",
+        "description": "Онлайн-игра, где вы развиваете небольшой форпост и превращаете его в поселение. Создано с помощью Vue.js."
       }
     },
     "backendProjects": {
@@ -508,7 +516,10 @@
       "todoMailer": {
         "name": "Todo Mailer",
         "description": "Todo Mailer — זהו תוסף תזכורת פשוט ששולח את המשימות שלך בדואר אלקטרוני כדי שלא יאבדו בכרטיסיות דפדפן וחלונות קופצים."
-      }
+      },
+      "four-cubits": {
+        "name": "ארבה אמות",
+"description": "Vue.js-ארבה אמות זה משחק אונליין. מתרתו להפוך מאחז קטן לישוב. נכתב ב"      }
     },
     "backendProjects": {
       "page": {
